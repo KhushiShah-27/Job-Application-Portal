@@ -130,3 +130,19 @@ npm run dev
 The server will run at:
 
 http://localhost:5000
+
+## Postman Collection
+
+The Postman collection is included in the root directory.
+
+File: `Job-Application-Portal.postman_collection.json`
+
+### Import Instructions
+
+1. Download the Postman collection JSON file.
+2. Open Postman.
+3. Click Import.
+4. Select the downloaded JSON file.
+5. Import the collection.
+6. Configure the base URL and JWT token.
+7. Start testing the APIs.
